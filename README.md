@@ -154,11 +154,6 @@ npm run dev
 cd frontend
 npm install
 ```
-#### 1️⃣ Instalar dependencias
-```bash
-cd frontend
-npm install
-```
 ### 2️⃣ Ejecutar el frontend
 ```bash
 npm run dev
@@ -182,11 +177,11 @@ POST   /api/auth/login
 
 ### 🔒 Middleware y validaciones
 
-✔ ErrorHandler global
-✔ Validaciones manuales + Sequelize
-✔ DNI y Email únicos
-✔ Sanitización básica
-✔ Control de fechas
+- ✔ ErrorHandler global
+- ✔ Validaciones manuales + Sequelize
+- ✔ DNI y Email únicos
+- ✔ Sanitización básica
+- ✔ Control de fechas
 
 ### 📐 Arquitectura
 
