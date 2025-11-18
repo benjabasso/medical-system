@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Build
+dist/
+build/
+
+# Env
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs
+*.log
+log-*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Historia de VS Code
+.history/
