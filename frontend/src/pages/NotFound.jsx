@@ -7,7 +7,7 @@ export default function NotFound() {
             <p className="text-gray-600 text-xl mb-6">Página no encontrada</p>
             <Link
                 to="/dashboard"
-                className="bg-[#1823ab] text-white px-4 py-2 rounded hover:bg-[#1823ab]"
+                className="bg-[#1823ab] text-white px-4 py-2 rounded hover:bg-blue-900"
             >
                 Volver al inicio
             </Link>

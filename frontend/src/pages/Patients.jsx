@@ -16,7 +16,7 @@ export default function Patients() {
     onSuccess: () => queryClient.invalidateQueries(["patients"])
     })
 
-    if (isLoading) return <DashboardLayout>Cargando...</DashboardLayout>
+    if (isLoading) return <>Cargando...</>
 
     return (
         <>

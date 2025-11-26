@@ -11,7 +11,7 @@ export default function PatientEdit() {
     const queryClient = useQueryClient()
     const isNew = id === undefined
     const user = useAuth()
-    const [serverError, setServerError] = useState(null) 
+    const [serverError, setServerError] = useState(null)
 
     const { data: patient, isLoading } = useQuery({
         queryKey: ["patient", id],
@@ -43,7 +43,7 @@ export default function PatientEdit() {
         }
     })
 
-    if (!isNew && isLoading) return <>Cargando...</>
+    if (!isNew && isLoading) return <>Cargando...</>    
 
     const defaultValues = isNew
         ? {

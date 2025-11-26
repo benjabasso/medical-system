@@ -1,4 +1,6 @@
 import { useForm } from "react-hook-form"
+import { patientSchema } from "./validation.js"
+import { yupResolver } from "@hookform/resolvers/yup"
 
 export default function PatientForm({ defaultValues, onSubmit, serverError }) {
 
@@ -6,7 +8,9 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
         register,
         handleSubmit,
         formState: { errors }
-    } = useForm({ defaultValues })
+    } = useForm({ defaultValues,
+        resolver: yupResolver(patientSchema)
+        })
 
     return (
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-5 max-w-xl mx-auto">
@@ -14,7 +18,7 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
             {/* Nombre */}
             <div>
                 <input
-                    {...register("name", { required: "El nombre es obligatorio" })}
+                    {...register("name")}
                     placeholder="Nombre"
                     className="border p-2 rounded w-full"
                 />
@@ -29,7 +33,7 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
             <div>
                 <input
                     type="date"
-                    {...register("birthDate", { required: "La fecha de nacimiento es obligatoria" })}
+                    {...register("birthDate")}
                     className="border p-2 rounded w-full"
                 />
                 {errors.birthDate && (
@@ -42,7 +46,7 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
             {/* DNI */}
             <div>
                 <input
-                    {...register("dni", { required: "El DNI es obligatorio" })}
+                    {...register("dni")}
                     placeholder="DNI"
                     className="border p-2 rounded w-full"
                 />
@@ -66,13 +70,7 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
             <div>
                 <input
                     type="email"
-                    {...register("email", {
-                        required: "El email es obligatorio",
-                        pattern: {
-                            value: /\S+@\S+\.\S+/,
-                            message: "Formato de email inválido"
-                        }
-                    })}
+                    {...register("email")}
                     placeholder="Email"
                     className="border p-2 rounded w-full"
                 />
@@ -86,7 +84,7 @@ export default function PatientForm({ defaultValues, onSubmit, serverError }) {
             {/* Teléfono */}
             <div>
                 <input
-                    {...register("phone", { required: "El teléfono es obligatorio" })}
+                    {...register("phone")}
                     placeholder="Teléfono"
                     className="border p-2 rounded w-full"
                 />

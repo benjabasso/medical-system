@@ -4,7 +4,7 @@ import { meRequest } from "../api/auth.service"
 export const AuthContext = createContext()
 
 export function AuthProvider({ children }) {
-    const [user, setUser] = useState(undefined)   // <<-- importante: undefined, no null
+    const [user, setUser] = useState(undefined)
     const [loading, setLoading] = useState(true)
 
     useEffect(() => {
@@ -26,7 +26,7 @@ export function AuthProvider({ children }) {
         .finally(() => setLoading(false))
     }, [])
 
-    if (loading) return null // o un spinner
+    if (loading) return <div className="text-center mt-10">Cargando...</div>
 
     return (
     <AuthContext.Provider value={{ user, setUser }}>

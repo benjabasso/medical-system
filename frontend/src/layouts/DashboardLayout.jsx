@@ -33,7 +33,7 @@ export default function DashboardLayout() {
                 <X size={22} />
             </button>
 
-            <Link to="/dashboard" onClick={() => setOpen(false)}>
+            <Link to="/" onClick={() => setOpen(false)}>
                 <img className="w-20 h-20 drop-shadow-md" src="../../public/logoicon.png" alt="Logo" />
             </Link>
             </div>
@@ -41,7 +41,7 @@ export default function DashboardLayout() {
             <hr className="mb-6 border-t border-[#1823ab]/40" />
 
             <nav className="flex flex-col gap-4 text-gray-700 font-medium">
-            <Link to="/dashboard" onClick={() => setOpen(false)} className="hover:text-[#1823ab]">
+            <Link to="/" onClick={() => setOpen(false)} className="hover:text-[#1823ab]">
                 Dashboard
             </Link>
 
@@ -86,7 +86,7 @@ export default function DashboardLayout() {
             </button>
 
             {/* Branding */}
-            <Link to="/dashboard">
+            <Link to="/">
             <h1 className="w-55 h-7 font-bold text-[#1823ab] tracking-wide select-none ">
             <img src="/titleicon.png" alt="Titulo Medical Systems"/>
             </h1>

@@ -25,7 +25,7 @@ export const protect = catchAsync(async (req, res, next) => {
             return next(new AppError('El usuario ya no existe', 401));
         }
 
-        req.user = user; // Guardamos el usuario en la request
+        req.user = user;
         next();
     } catch (err) {
         next(new AppError('Unvalid token', 401));

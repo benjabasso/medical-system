@@ -17,7 +17,6 @@ export default function AppRouter() {
             <Routes>
 
                 <Route element={<AuthLayout />}>
-                    <Route path="/" element={<Login />} />
                     <Route path="/login" element={<Login />} />
                     <Route path="/register" element={<Register />} />
                 </Route>
@@ -25,7 +24,7 @@ export default function AppRouter() {
                 <Route element={<ProtectedRoute />}>
                     <Route element={<DashboardLayout />}>
 
-                        <Route path="/dashboard" element={<Dashboard />} />
+                        <Route path="/" element={<Dashboard />} />
                         <Route path="/patients" element={<Patients />} />
                         <Route path="/patients/new" element={<PatientEdit key="new"/>} />
                         <Route path="/patients/:id" element={<PatientEdit />} />

@@ -23,7 +23,7 @@ export default function Login() {
             localStorage.setItem("token", res.data.token)
             setUser(res.data.user)
             toast.success("Bienvenido")
-            window.location.href = "/dashboard"
+            window.location.href = "/"
         } catch {
             toast.error("Email o contraseña inválidos")
         }
